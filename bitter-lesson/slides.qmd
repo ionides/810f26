@@ -1,0 +1,78 @@
+---
+title: |
+  The bitter lesson
+author: 
+  - Which statistical tasks are on which side?
+date: 11-30-2026
+date-format: long
+format:
+  beamer:
+    fontsize: 12pt
+    cite-method: natbib
+    biblio-style: apalike
+    incremental: false
+    slide-level: 2
+    classoption: t
+    aspectratio: 169
+    header-includes:
+      - \usepackage{amssymb}
+      - \setbeamertemplate{footline}[page number]
+
+---
+
+
+
+## The Bitter Lesson (Richard Sutton, 2019)
+
+* An [influential essay](https://en.wikipedia.org/wiki/Bitter_lesson)
+
+"We have to learn the bitter lesson that building in how we think we think does not work in the long run. The bitter lesson is based on the historical observations that 1) AI researchers have often tried to build knowledge into their agents, 2) this always helps in the short term, and is personally satisfying to the researcher, but 3) in the long run it plateaus and even inhibits further progress, and 4) breakthrough progress eventually arrives by an opposing approach based on scaling computation by search and learning. The eventual success is tinged with bitterness, and often incompletely digested, because it is success over a favored, human-centric approach."
+
+* This is now widely accepted in AI, so we take it as a premise.
+
+## In Statistics
+
+* Which research questions in statistics are on the wrong side of the bitter lesson? i.e., the work will become irrelevant fairly soon as AI scales, and will not contribute to this scaling. 
+
+* What statistics research is on the right side of the bitter lesson? 
+
+
+## Prompt engineering
+
+* On the wrong side?
+
+Lee, J. W., Szegda, W., Song, Z. and Ionides, E. L. (2026). Jagged AI in Scientific Peer Review: Evidence from POMP Data Analysis. [arXiv:2605.07855](https://arxiv.org/abs/2605.07855) 
+
+
+## Randomized controlled experiment (RCE) and observational studies (OS)
+
+* An OS uses existing data to make (causal) conclusions.
+
+* Will AI avoid the problem of confounding by knowing all the potential confounding pathways?
+
+* An RCE avoids confounding by randomized treatment
+
+
+## The Lucas Critique in the context of the Bitter Lesson
+
+Lucas, 1976. It is naive to try to predict the effects of a change in [economic] policy entirely on the basis of relationships observed in historical data.
+
+* This is usually taken to mean that we need theory in addition to empirical predictions.
+
+* But, what if the "historical data" include all previous theory, and all evidence that could be used to build and defend any not-yet-formulated theory?
+
+
+## A conclusion
+
+* AI is like Newton: if it sees further, it is by standing on the shoulders of giants.
+
+* Adding scientific knowledge remains important, whether the papers are read by humans or AI.
+
+* Meta-analysis of existing knowledge will be increasingly an AI activity.
+
+
+## How does high-performance statistical computing (HPSC) fit in?
+
+* Large calculations can add scientific knowledge that is not otherwise available.
+
+* Pushing the limits of the models we (or AI) can fit to data will improve the quality of the information available to AI.
