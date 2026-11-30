@@ -32,6 +32,16 @@ pip install -U "jax[cuda13]"
 # Then, in the same directory,
 sbatch test-jax.sbat
 \end{verbatim}
+JAX can also be run on you laptop, using CPU rather than GPU. If the GPU queue on greatlakes is prohibitive, you can do this instead.
+\begin{verbatim}
+# assuming 810f26 has been cloned from https://github.com/ionides
+cd 810f26/jax
+python3 -m venv .venv-jax
+source .venv-jax/bin/activate
+pip install --upgrade pip
+pip install jax
+python test-jax.py
+\end{verbatim}
 
 \begin{enumerate}
 
