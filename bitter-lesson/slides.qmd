@@ -76,3 +76,13 @@ Lucas, 1976. It is naive to try to predict the effects of a change in [economic]
 * Large calculations can add scientific knowledge that is not otherwise available.
 
 * Pushing the limits of the models we (or AI) can fit to data will improve the quality of the information available to AI.
+
+
+## Interdisciplinary research and the bitter lesson
+
+* AI greatly facilitates interdisciplinary work.
+
+* It devalues mediocre interdisciplinary research and leads to higher expectations.
+
+Tukey: "The best thing about being a statistician is that you get to play in everyone's backyard."
+
