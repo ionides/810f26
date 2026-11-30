@@ -27,18 +27,22 @@ Instructor: Edward Ionides
 
 * Homework 8. Preparation for ERC workshop. See email from workshop organizers.
 
-* [Homework 9. Linux and the command line](hw09.pdf). Sample [.bash_profile](https://github.com/ionides/ionides.github.io/blob/master/computing/mac/bash_profile) used for my Mac laptop.
+* [Homework 9. Linux and the command line](hw09.pdf).
 
-* [Homework 10. Parallel statistical computing](hw10.pdf). [Notes on JAX](jax/slides.pdf).
+    + Sample [.bash_profile](https://github.com/ionides/ionides.github.io/blob/master/computing/mac/bash_profile) used for my Mac laptop.
+
+* [Homework 10. Parallel statistical computing](hw10.pdf).
+
+    + [Notes on JAX](jax/slides.pdf).
 
 * [Homework 11. Statistical computing on greatlakes](hw11.pdf).
 
     + [Introductory notes on command-line usage of greatlakes](gl/slides.pdf).
+    + [Notes on the bitter lesson](bitter-lesson/slides.pdf)
+  
+* [Homework 12. Parallel statistical computing on GPUs using Jax](hw11.pdf).
 
 <!--
-
-* [Homework 11. Parallel statistical computing on GPUs using Jax](hw11.pdf).
-
 * Class 13 [slides](jax/slides.pdf).
 
 * Class 14 [slides](pypomp/slides.pdf)
