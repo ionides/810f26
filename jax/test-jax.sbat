@@ -1,0 +1,17 @@
+#!/bin/bash
+#SBATCH --job-name=test-jax
+#SBATCH --account=ionides@umich.edu
+#SBATCH --partition=spgpu          # Options: gpu, spgpu, gpu_mig40, gpu-rtx6000
+#SBATCH --gres=gpu:1               # Number of GPUs requested (required)
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --cpus-per-task=1          # Scale CPUs proportionally to GPU count
+#SBATCH --mem=32G                  # Scale RAM proportionally to GPU count
+#SBATCH --time=00:02:00            # Format: DD-HH:MM:SS or HH:MM:SS
+#SBATCH --output=%x-%j.log
+
+module load python
+source .venv-jax/bin/activate
+module load python
+python test-jax.py
+

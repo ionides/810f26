@@ -1,0 +1,55 @@
+\documentclass[12pt]{article}
+\usepackage{fullpage,hyperref}\setlength{\parskip}{3mm}\setlength{\parindent}{0mm}
+\begin{document}
+
+\begin{center}\bf
+Homework 12. Due by 11:59pm on Sunday 12/6.
+
+Parallel statistical computing on GPUs using JAX.
+
+\end{center}
+
+This homework introduces JAX, a Python library offering just-in-time compilation and parallelization across CPU and GPU hardware.
+If you have used Jax before, please share your insights. If not, enjoy taking it for a test drive!
+You may want to browse \url{https://docs.jax.dev/en/latest/jax-101.html}.
+Write brief answers to the following questions, by editing the tex file available at \url{https://ionides.github.io/810f26/}, and submit the resulting pdf file via Canvas. 
+
+Set up JAX on greatlakes. The following code obtains an interactive GPU session on a greatlakes login node:
+\begin{verbatim}
+salloc --account=stats_dept1 --partition=gpu --gres=gpu:1 --cpus-per-gpu=1
+\end{verbatim}
+This can be convenient for experimentation, however when the GPUs are heavily utilized, you may not get an interactive GPU quickly, and it is more convenient to run a batch job.
+For good practice, we set up a virtual python environment. This can be done on the login node, before running the job.
+\begin{verbatim}
+# assuming 810f26 has been cloned from https://github.com/ionides
+cd 810f26/jax
+module load python
+python -m venv .venv-jax
+source .venv-jax/bin/activate
+pip install --upgrade pip
+pip install -U "jax[cuda13]"
+
+# Then, in the same directory,
+sbatch test-jax.sbat
+\end{verbatim}
+
+\begin{enumerate}
+
+\item Report on any issues encountered running test-jax.py. Hopefully it is straightforward. 
+
+YOUR ANSWER HERE.
+
+\item How does the run time compare to the CPU parallelization we did for homeworks 10 and 11?
+
+YOUR ANSWER HERE.
+
+\item Inspecting test-jax.py you may find unusual features. Why do we need \texttt{block\_until\_ ready} and \texttt{jax.random.split}? Is there anything else in the code that you are curious about?
+
+YOUR ANSWER HERE.
+  
+\item What statistical tasks is JAX appropriate for? If you check online, you can find what statitical tasks JAX is currently used for.
+
+YOUR ANSWER HERE.
+
+\end{enumerate}
+\end{document}
