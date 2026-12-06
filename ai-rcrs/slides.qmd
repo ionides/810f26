@@ -1,0 +1,103 @@
+---
+title: |
+  AI and RCRS\newline
+  In the context of academic statistics
+date: 12-07-2026
+date-format: long
+format:
+  beamer:
+    fontsize: 12pt
+    cite-method: natbib
+    biblio-style: apalike
+    incremental: false
+    slide-level: 2
+    classoption: t
+    aspectratio: 169
+    header-includes:
+      - \usepackage{amssymb}
+      - \setbeamertemplate{footline}[page number]
+
+---
+
+
+
+## Premise
+
+* The principles of responsible conduct in research and scholarship (RCRS) and their enforcement were designed to help science operate in the interests of society.
+
+* How should we change RCRS principles, or their interpretation or implementation, in the AI era?
+
+* One way to think about how science should operate in the AI era is to revisit RCRS topics: Publication, peer review, academic misconduct (fabrication, falsification, plagiarism), mentoring, reproducibility, conflicts of interest.
+
+
+## This is not about AI safety
+
+* Let's premise that hard and important problems of AI safety becomes adequately solved before endangering this human civilization.
+
+* Otherwise, we should work on that instead!
+
+## The mountain of scientific knowledge
+
+* Newton (1675) wrote, "If I have seen further it is by standing on the shoulders of Giants." 
+
+* Nowadays, no human can comprehend more than a tiny fraction of documented human knowledge. The Giant has become a Mountain.
+
+* Yet, science is tasked with adding solid material to this mountain.
+
+
+## A case study: Statistical computing in research
+
+* How to apply RCRS principles in the AI era is not separable from the issue of how science will be conducted in the AI era.
+
+## The human role in scientific/statistical computing in the AI era
+
+Math is sometimes thought to be a vehicle for proving things, but scientifically it is a vehicle for stating things (since proof comes from experiment).
+
+To see the importance of math, consider instead the happy fact that we don't have to read and write machine code in order to use computers. 
+
+Machine code provides an exact mathematical implementation of a specification in a higher level language (e.g., C). So far as this is true, we can leave machine code to the machines, and almost all of us do, almost all the time.
+
+Prompting AIs is not (currently, usually) like that. Many decisions by the AI do not follow mathematically from the prompt. This may be what you want, unless your prompt is a mathematically well-defined instruction.
+
+AI can help turn your prompt into a mathematical specification: the _planning stage_ done in collaboration with the AI. The resulting AI report on a data analysis would mathematically specify what was done without any code.
+
+
+## The take-home
+
+* Even as proving new theorems becomes increasingly an AI sport, the scientific value of mathematical reasoning is enhanced for the foreseeable future.
+
+* Reproducibility (a key component of RCRS) for statistical data analysis may be abstracted to a mathematical specification.
+
+* __This has not happened yet. Meanwhile, careful criticism of source code remains a human obligation for responsible numerical research.__
+
+## On futurology
+
+“Divination is one of the most imprecise branches of magic. I shall not conceal from you that I have very little patience with it.” (Rowling, 2004)
+
+* Principles may be more persistent than implementation details.
+
+* __The underlying principle of RCRS is that science can and should be organized to enhance human welfare, acknowledging that this is connected to broader planetary welfare.__
+
+* This principle appears entirely compatible with AI-enhanced science?!
+
+
+## Criticism of this reasoning should be independent of my credentials, but here they are anyway
+
+* Taught RCRS (STATS 810) twelve times since 2012. 
+<!--
+2012, 2013, 2014, 2015 [from email]
+2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 [from github]
+-->
+
+* Led the development of the department policy on AI in undergraduate classes <https://lsa.umich.edu/stats/about/ai-use-guidelines-.html>
+
+* Fellow of the American Association for the Advancement of Science
+
+* Researcher in theory, methodology & applications for statistical computation in dynamic systems
+
+* Chair elect of Statistical Computing Section of American Statistical Association
+
+
+
+
+
