@@ -2,6 +2,7 @@
 title: |
   AI and RCRS\newline
   In the context of academic statistics
+author: Edward Ionides
 date: 12-07-2026
 date-format: long
 format:
@@ -59,7 +60,7 @@ Machine code provides an exact mathematical implementation of a specification in
 
 Prompting AIs is not (currently, usually) like that. Many decisions by the AI do not follow mathematically from the prompt. This may be what you want, unless your prompt is a mathematically well-defined instruction.
 
-AI can help turn your prompt into a mathematical specification: the _planning stage_ done in collaboration with the AI. The resulting AI report on a data analysis would mathematically specify what was done without any code.
+AI can help turn your prompt into a mathematical specification in a collaborative _planning stage_. The resulting AI report on a data analysis would mathematically specify what was done without any code.
 
 
 ## The take-home
@@ -89,7 +90,7 @@ AI can help turn your prompt into a mathematical specification: the _planning st
 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 [from github]
 -->
 
-* Led the development of the department policy on AI in undergraduate classes <https://lsa.umich.edu/stats/about/ai-use-guidelines-.html>
+* Led the development of the department policy on AI in undergraduate classes (<https://lsa.umich.edu/stats/about/ai-use-guidelines-.html>)
 
 * Fellow of the American Association for the Advancement of Science
 
