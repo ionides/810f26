@@ -29,7 +29,7 @@ Instructor: Edward Ionides
 
 * [Homework 9. Linux and the command line](hw09.pdf).
 
-    + Sample [.bash_profile](https://github.com/ionides/ionides.github.io/blob/master/computing/mac/bash_profile) used for my Mac laptop.
+    + Sample [.bash_profile](https://github.com/ionides/ionides.github.io/blob/master/computing/mac/bash_profile) used for my Mac laptop
 
 * [Homework 10. Parallel statistical computing](hw10.pdf).
 
@@ -37,11 +37,13 @@ Instructor: Edward Ionides
 
 * [Homework 11. Statistical computing on greatlakes](hw11.pdf).
 
-    + [Introductory notes on command-line usage of greatlakes](gl/slides.pdf).
+    + [Introductory notes on command-line usage of greatlakes](gl/slides.pdf)
     + [Notes on the bitter lesson](bitter-lesson/slides.pdf)
   
-* [Homework 12. Parallel statistical computing on GPUs using Jax](hw11.pdf).
+* [Homework 12. Parallel statistical computing on GPUs using JAX](hw11.pdf).
 
+    + [Notes on RCRS and AI](ai-rcrs/slides.pdf)
+    
 <!--
 * Class 13 [slides](jax/slides.pdf).
 
