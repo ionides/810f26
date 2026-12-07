@@ -29,7 +29,7 @@ source .venv-jax/bin/activate
 pip install --upgrade pip
 pip install -U "jax[cuda13]"
 
-# Then, in the jax sub-directory,
+# Then, in the same directory,
 sbatch test-jax.sbat
 \end{verbatim}
 JAX can also be run on you laptop, using CPU rather than GPU. If the GPU queue on greatlakes is prohibitive, you can do this instead.
